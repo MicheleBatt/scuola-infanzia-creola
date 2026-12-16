@@ -451,6 +451,7 @@ main {
 /* L'intestazione è fissa in cima: senza questo margine, saltando a un'ancora
    la sezione di destinazione finirebbe nascosta sotto al menu */
 .info-box[id],
+.avviso[id],
 section[id] {
     scroll-margin-top: 150px;
 }
@@ -1215,6 +1216,7 @@ footer {
 
     /* L'intestazione è fissa anche qui, ma più bassa: il menu è chiuso */
     .info-box[id],
+    .avviso[id],
     section[id] {
         scroll-margin-top: 100px;
     }
